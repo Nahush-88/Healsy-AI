@@ -1,0 +1,54 @@
+{
+  "name": "Challenge",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Challenge title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Challenge description"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "mind",
+        "body",
+        "nutrition",
+        "sleep",
+        "skin"
+      ],
+      "description": "Challenge category"
+    },
+    "duration_days": {
+      "type": "number",
+      "description": "Challenge duration in days"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "description": "Challenge difficulty level"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Icon name for the challenge"
+    },
+    "is_premium": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether challenge requires premium"
+    }
+  },
+  "required": [
+    "title",
+    "description",
+    "category",
+    "duration_days",
+    "difficulty"
+  ]
+}
